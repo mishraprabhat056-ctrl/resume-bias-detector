@@ -18,7 +18,7 @@ identifiers before screening, and get a per-document **diversity-risk report**.
 ## Install
 
 ```bash
-git clone https://github.com/<Prabhat Mishra>/resume-bias-detector.git
+git clone https://github.com/<mishraprabhat056-ctrl>/resume-bias-detector.git
 cd resume-bias-detector
 pip install .            # core
 pip install ".[pdf]"     # + PDF input
